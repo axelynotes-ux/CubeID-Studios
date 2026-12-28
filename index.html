@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CubeID Studios — Creative Studio from Indonesia</title>
+  <meta name="description" content="CubeID Studios, formerly StarNotes, is an independent creative studio from Indonesia.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CubeID Studios — Formerly StarNotes">
+  <meta property="og:description" content="An independent creative studio from Indonesia.">
+  <!-- Ganti dengan URL lengkap setelah website online -->
+  <meta property="og:image" content="assets/banner.png">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/logo.png" alt="" width="30" height="30">CubeID Studios</a>
+    <nav id="menu">
+      <a href="#home" data-t="home">Home</a>
+      <a href="#about" data-t="about">About</a>
+      <a href="#projects" data-t="projects">Projects</a>
+      <a href="#members" data-t="members">Members</a>
+      <a href="#contact" data-t="contact">Contact</a>
+    </nav>
+    <div class="lang"><button type="button" data-lang="en">EN</button>|<button type="button" data-lang="id">ID</button></div>
+    <button type="button" class="burger" aria-controls="menu" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="wrap split">
+      <div>
+        <p class="origin" data-t="based">BASED IN INDONESIA 🇮🇩</p>
+        <h1 data-t="heroTitle">WE BUILD IDEAS INTO REALITY.</h1>
+        <p class="lead" data-t="heroSub">Welcome to CubeID Studios — formerly known as StarNotes.</p>
+        <div class="actions">
+          <a class="btn" href="#projects" data-t="explore">Explore Projects</a>
+          <a class="btn ghost" href="#members" data-t="meet">Meet Our Team</a>
+        </div>
+      </div>
+      <div class="scene">
+        <img class="hero-logo" src="assets/logo.png" alt="CubeID Studios">
+        <div class="cube c1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cube c2" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cube c3" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <h2 data-t="aboutTitle">More Than Just A Studio.</h2>
+        <p data-t="about1">CubeID Studios started as StarNotes.</p>
+        <p data-t="about2">Now, we are CubeID Studios.</p>
+        <p data-t="originText">An independent creative studio from Indonesia.</p>
+        <p data-t="believe">We believe every idea has potential.</p>
+      </div>
+      <div>
+        <img class="banner" src="assets/banner.png" alt="CubeID Studios" loading="lazy">
+        <ul class="facts">
+          <li data-t="formerly">Formerly StarNotes</li>
+          <li data-t="founded">Founded by AxelyNotes</li>
+          <li data-t="count">4 Team Members</li>
+          <li data-t="type">Minecraft &amp; Digital Creative Studio</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="tint">
+    <div class="wrap">
+      <h2 data-t="projTitle">Our Projects</h2>
+      <div class="grid" id="projectGrid"></div>
+      <div class="band">
+        <div>
+          <h3 data-t="addTitle">Explore Our Minecraft Add-ons</h3>
+          <p data-t="addText">Discover our Minecraft add-ons, showcases, and creative projects on YouTube.</p>
+        </div>
+        <a class="btn" href="https://www.youtube.com/@AxelyNotes" target="_blank" rel="noopener" data-t="youtube">Visit our YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="members">
+    <div class="wrap">
+      <h2 data-t="teamTitle">Meet The Creators.</h2>
+      <div class="team" id="teamGrid"></div>
+    </div>
+  </section>
+
+  <section id="journey" class="tint">
+    <div class="wrap">
+      <h2 data-t="journey">Our Journey</h2>
+      <p class="intro" data-t="journeyText">From StarNotes to CubeID Studios.</p>
+      <ol class="timeline">
+        <li><h3>STARNOTES</h3><p data-t="t1">The Beginning — Our original identity.</p></li>
+        <li><h3>CUBEID STUDIOS</h3><p data-t="t2">The Evolution — A new name and a new vision.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2 data-t="cta">Let’s Create Something.</h2>
+      <p data-t="ctaText">Have an idea, collaboration, or project in mind?</p>
+      <a class="btn" href="https://www.youtube.com/@AxelyNotes" target="_blank" rel="noopener">YouTube @AxelyNotes</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>CubeID Studios</strong>
+    <p data-t="formerly">Formerly StarNotes</p>
+    <p data-t="motto">“Built with creativity, powered by ideas.”</p>
+    <small data-t="rights">© 2026 CubeID Studios. All rights reserved.</small>
+  </div>
+</footer>
+
+<dialog id="info">
+  <h3></h3>
+  <p></p>
+  <p data-t="soon">More details are coming soon.</p>
+  <form method="dialog"><button class="btn" data-t="close">Close</button></form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
