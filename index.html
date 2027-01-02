@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CubeID Studios — Creativity Meets Technology</title>
+  <meta name="description" content="An independent creative studio from Indonesia exploring Minecraft development, 3D modeling, digital experiences, and technology.">
+  <meta name="theme-color" content="#080B10">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CubeID Studios">
+  <meta property="og:title" content="CubeID Studios — Creativity Meets Technology">
+  <meta property="og:description" content="An independent creative studio from Indonesia.">
+  <!-- Ganti dengan URL lengkap (https://…/assets/banner.png) setelah online -->
+  <meta property="og:image" content="assets/banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>var d=document.documentElement;d.classList.add('js');try{d.dataset.theme=localStorage.getItem('cubeid-theme')||'dark'}catch(e){}</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/logo.png" alt="" width="30" height="30"><span>CubeID Studios</span></a>
+    <nav id="menu">
+      <a href="#home" data-t="home">Home</a>
+      <a href="#about" data-t="about">About</a>
+      <a href="#projects" data-t="projects">Projects</a>
+      <a href="#members" data-t="members">Members</a>
+      <a href="#contact" data-t="contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <div class="lang"><button type="button" data-lang="en">EN</button>|<button type="button" data-lang="id">ID</button></div>
+      <button type="button" class="theme" data-label="theme"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+      <button type="button" class="burger" aria-controls="menu" aria-expanded="false" data-label="menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="wrap split">
+      <div>
+        <p class="origin" data-t="based">BASED IN INDONESIA 🇮🇩</p>
+        <h1 data-t="heroTitle">CREATIVITY MEETS TECHNOLOGY.</h1>
+        <p class="lead" data-t="heroSub">An independent creative studio exploring Minecraft development, 3D modeling, digital experiences, and technology.</p>
+        <div class="actions">
+          <a class="btn" href="#projects" data-t="explore">Explore Projects</a>
+          <a class="btn ghost" href="#members" data-t="meet">Meet Our Team</a>
+        </div>
+        <p class="former" data-t="formerly">Formerly StarNotes</p>
+      </div>
+      <div class="scene">
+        <div class="cube big" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <img class="hero-logo" src="assets/logo.png" alt="CubeID Studios" width="512" height="512">
+        <div class="cube c1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cube c2" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="split reveal">
+        <div>
+          <h2 data-t="aboutTitle">More Than Just A Studio.</h2>
+          <p data-t="about1">CubeID Studios started as StarNotes.</p>
+          <p data-t="about2">Now, we are CubeID Studios.</p>
+          <p data-t="originText">An independent creative studio from Indonesia.</p>
+        </div>
+        <div>
+          <img class="banner" src="assets/banner.png" alt="CubeID Studios" width="1200" height="630" loading="lazy">
+          <ul class="facts">
+            <li data-t="formerly">Formerly StarNotes</li>
+            <li data-t="founded">Founded by AxelyNotes</li>
+            <li data-t="count">4 Team Members</li>
+            <li data-t="type">Minecraft &amp; Digital Creative Studio</li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="ideas reveal" data-t="ideas">We build ideas into reality.</h3>
+      <div class="pillars reveal">
+        <div class="pillar"><h4 data-t="vision">Vision</h4><p data-t="visionText">A place where creativity meets technology.</p></div>
+        <div class="pillar"><h4 data-t="mission">Mission</h4><p data-t="missionText">Build unique digital experiences together.</p></div>
+        <div class="pillar"><h4 data-t="philosophy">Philosophy</h4><p data-t="believe">Every idea has potential.</p></div>
+        <div class="pillar"><h4 data-t="focus">Development focus</h4><p data-t="focusText">Add-ons, 3D modeling, coding, building, and editing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="tint">
+    <div class="wrap">
+      <h2 class="reveal" data-t="projTitle">Our Projects</h2>
+      <div class="reveal">
+        <div class="filters">
+          <button type="button" data-f="all" data-t="all" aria-pressed="true">All</button>
+          <button type="button" data-f="minecraft" data-t="fMinecraft" aria-pressed="false">Minecraft</button>
+          <button type="button" data-f="web" data-t="fWeb" aria-pressed="false">Web &amp; Digital</button>
+          <button type="button" data-f="lab" data-t="fLab" aria-pressed="false">Experiments</button>
+        </div>
+        <div class="grid" id="projectGrid"></div>
+      </div>
+      <div class="band reveal">
+        <div>
+          <h3 data-t="addTitle">Explore Our Minecraft Add-ons</h3>
+          <p data-t="addText">Discover our Minecraft add-ons, showcases, and creative projects on YouTube.</p>
+        </div>
+        <a class="btn" href="https://www.youtube.com/@AxelyNotes" target="_blank" rel="noopener" data-t="youtube">Visit our YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="members">
+    <div class="wrap">
+      <h2 class="reveal" data-t="teamTitle">Meet The Creators.</h2>
+      <div class="team reveal" id="teamGrid"></div>
+    </div>
+  </section>
+
+  <section id="journey" class="tint">
+    <div class="wrap">
+      <h2 class="reveal" data-t="journey">Our Journey</h2>
+      <p class="intro reveal" data-t="journeyText">From StarNotes to CubeID Studios.</p>
+      <ol class="timeline reveal">
+        <li><h3>STARNOTES</h3><p data-t="t1">The Beginning — Our original identity.</p></li>
+        <li><h3>CUBEID STUDIOS</h3><p data-t="t2">The Evolution — A new name and a new vision.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <h2 data-t="cta">Let’s Create Something.</h2>
+        <p data-t="ctaText">Have an idea, collaboration, or project in mind?</p>
+        <a class="btn" href="https://www.youtube.com/@AxelyNotes" target="_blank" rel="noopener">YouTube @AxelyNotes</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>CubeID Studios</strong>
+    <p data-t="formerly">Formerly StarNotes</p>
+    <p data-t="motto">“Built with creativity, powered by ideas.”</p>
+    <small data-t="rights">© 2026 CubeID Studios. All rights reserved.</small>
+  </div>
+</footer>
+
+<dialog id="info" aria-labelledby="mName">
+  <div class="modal">
+    <div class="thumb" id="mThumb"></div>
+    <div class="body">
+      <small id="mCat"></small>
+      <h3 id="mName"></h3>
+      <p id="mDesc"></p>
+      <p id="mSoon" data-t="soon">More details are coming soon.</p>
+      <div class="actions">
+        <a class="btn" id="mLink" target="_blank" rel="noopener" data-t="open">Open link</a>
+        <form method="dialog"><button class="btn ghost" data-t="close">Close</button></form>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
